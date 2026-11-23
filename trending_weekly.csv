@@ -1,11 +1,11 @@
 rank,owner,name,url,description,language,stars_total,forks,stars_this_week
-1,GoogleChrome,modern-web-guidance-src,https://github.com/GoogleChrome/modern-web-guidance-src,Keep your coding agent up to date with the latest web best practices,TypeScript,7883,690,5692
-2,meta,astryx,https://github.com/meta/astryx,An open source design system that's fully customizable and agent ready,TypeScript,29457,2299,13501
-3,backnotprop,plannotator,https://github.com/backnotprop/plannotator,"The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",TypeScript,12400,1180,1719
-4,anthropics,skills,https://github.com/anthropics/skills,Public repository for Agent Skills,Python,195868,22999,6077
-5,vercel-labs,agent-browser,https://github.com/vercel-labs/agent-browser,Browser automation CLI for AI agents,Rust,51929,3627,4217
-6,we-promise,sure,https://github.com/we-promise/sure,The personal finance app for everyone (by everyone),Ruby,15934,1390,4556
-7,ZhuLinsen,daily_stock_analysis,https://github.com/ZhuLinsen/daily_stock_analysis,"LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",Python,72762,57660,4548
-8,sherlock-project,sherlock,https://github.com/sherlock-project/sherlock,Hunt down social media accounts by username across social networks,Python,113032,13027,10412
-9,google,elephant-goldfish-model,https://github.com/google/elephant-goldfish-model,Open-source plugin for designing and reviewing software with agents,Python,20258,1499,5060
-10,google-deepmind,mujoco,https://github.com/google-deepmind/mujoco,Multi-Joint dynamics with Contact. A general purpose physics simulator.,C++,18162,2205,1922
+1,backnotprop,plannotator,https://github.com/backnotprop/plannotator,"The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",TypeScript,14643,1424,2815
+2,google-labs-code,stitch-skills,https://github.com/google-labs-code/stitch-skills,"A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",TypeScript,12211,1509,2683
+3,GoogleChrome,modern-web-guidance-src,https://github.com/GoogleChrome/modern-web-guidance-src,Keep your coding agent up to date with the latest web best practices,TypeScript,10472,804,3575
+4,alibaba,open-code-review,https://github.com/alibaba/open-code-review,"Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",Go,55652,4604,3700
+5,mvanhorn,last30days-skill,https://github.com/mvanhorn/last30days-skill,"AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",Python,73331,6477,4731
+6,ChromeDevTools,chrome-devtools-mcp,https://github.com/ChromeDevTools/chrome-devtools-mcp,Chrome DevTools for coding agents,TypeScript,59005,4904,2268
+7,tradermonty,claude-trading-skills,https://github.com/tradermonty/claude-trading-skills,"Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",Python,7997,1502,2616
+8,ag-ui-protocol,ag-ui,https://github.com/ag-ui-protocol/ag-ui,AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.,TypeScript,21357,2159,3620
+9,meta,astryx,https://github.com/meta/astryx,An open source design system that's fully customizable and agent ready,TypeScript,32529,2554,3626
+10,pookjw,HermesEnabler,https://github.com/pookjw/HermesEnabler,Enable Hermès Watch Faces on any Apple Watch devices,Objective-C,2437,204,461
