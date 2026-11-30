@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-23T19:55:25.637520+00:00",
+  "generated_at_utc": "2026-11-30T20:54:32.385910+00:00",
   "count": 10,
   "repositories": [
     {
@@ -9,9 +9,9 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars_total": 14643,
-      "forks": 1424,
-      "stars_this_week": 2815
+      "stars_total": 15858,
+      "forks": 1405,
+      "stars_this_week": 1370
     },
     {
       "rank": 2,
@@ -20,9 +20,9 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars_total": 12211,
-      "forks": 1509,
-      "stars_this_week": 2683
+      "stars_total": 14811,
+      "forks": 1773,
+      "stars_this_week": 2387
     },
     {
       "rank": 3,
@@ -31,86 +31,86 @@
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars_total": 10472,
-      "forks": 804,
-      "stars_this_week": 3575
+      "stars_total": 12004,
+      "forks": 791,
+      "stars_this_week": 1662
     },
     {
       "rank": 4,
+      "owner": "n8n-io",
+      "name": "nod",
+      "url": "https://github.com/n8n-io/nod",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "stars_total": 5601,
+      "forks": 818,
+      "stars_this_week": 2065
+    },
+    {
+      "rank": 5,
       "owner": "alibaba",
       "name": "open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars_total": 55652,
-      "forks": 4604,
-      "stars_this_week": 3700
+      "stars_total": 57450,
+      "forks": 4635,
+      "stars_this_week": 1958
     },
     {
-      "rank": 5,
+      "rank": 6,
       "owner": "mvanhorn",
       "name": "last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars_total": 73331,
-      "forks": 6477,
-      "stars_this_week": 4731
+      "stars_total": 78132,
+      "forks": 7027,
+      "stars_this_week": 4898
     },
     {
-      "rank": 6,
+      "rank": 7,
       "owner": "ChromeDevTools",
       "name": "chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars_total": 59005,
-      "forks": 4904,
-      "stars_this_week": 2268
+      "stars_total": 59945,
+      "forks": 4836,
+      "stars_this_week": 1061
     },
     {
-      "rank": 7,
+      "rank": 8,
       "owner": "tradermonty",
       "name": "claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars_total": 7997,
-      "forks": 1502,
-      "stars_this_week": 2616
+      "stars_total": 9216,
+      "forks": 1531,
+      "stars_this_week": 1220
     },
     {
-      "rank": 8,
+      "rank": 9,
       "owner": "ag-ui-protocol",
       "name": "ag-ui",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars_total": 21357,
-      "forks": 2159,
-      "stars_this_week": 3620
+      "stars_total": 22259,
+      "forks": 2110,
+      "stars_this_week": 1035
     },
     {
-      "rank": 9,
+      "rank": 10,
       "owner": "meta",
       "name": "astryx",
       "url": "https://github.com/meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars_total": 32529,
-      "forks": 2554,
-      "stars_this_week": 3626
-    },
-    {
-      "rank": 10,
-      "owner": "pookjw",
-      "name": "HermesEnabler",
-      "url": "https://github.com/pookjw/HermesEnabler",
-      "description": "Enable Hermès Watch Faces on any Apple Watch devices",
-      "language": "Objective-C",
-      "stars_total": 2437,
-      "forks": 204,
-      "stars_this_week": 461
+      "stars_total": 34094,
+      "forks": 2659,
+      "stars_this_week": 1803
     }
   ]
 }
